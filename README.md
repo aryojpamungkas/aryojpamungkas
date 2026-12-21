@@ -94,10 +94,6 @@ Informatics undergraduate student at **Telkom University** passionate about brid
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryojpamungkas&theme=tokyonight" alt="Profile Summary" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/aryojpamungkas/aryojpamungkas@output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
 <!-- FOOTER WAVE -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" alt="Footer Banner" />
