@@ -10,13 +10,6 @@
 
 <!-- SOCIAL LINKS & PROFILE VIEWS -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/aryojatypamungkas/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:aryopamungkas2004@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aryojpamungkas&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<!-- SOCIAL LINKS & PROFILE VIEWS -->
-<p align="center">
   <a href="https://www.linkedin.com/in/aryojatypamungkas/">
     <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
