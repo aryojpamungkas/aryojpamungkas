@@ -1,11 +1,18 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=190&section=header&text=Aryo%20Jaty%20Pamungkas&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20%7C%20AI%20%26%20Computer%20Vision%20%7C%20Full-Stack%2C%20UI%2FUX%20%26%20QA&descAlignY=58&descSize=16" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=190&section=header&text=Aryo%20Jaty%20Pamungkas&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20AI%20-%20UI%20UX%20-%20Full%20Stack%20Developer&descAlignY=60&descSize=16" alt="Header Banner" width="100%" />
 </p>
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI+%26+Computer+Vision+Models;Crafting+Clean+%26+Intuitive+UI%2FUX+Designs;Full-Stack+Web+%26+Mobile+Dev+(Next.js%2C+Laravel%2C+Flutter%2C+Kotlin);Tinkering+with+Linux%2C+Docker+%26+Self-Hosted+Homelabs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI+%26+Computer+Vision+Models;Crafting+Clean+%26+Intuitive+UI%2FUX+Designs;Full-Stack+Web+%26+Mobile+Dev+(Next.js%2C+Laravel%2C+Flutter);Tinkering+with+Linux%2C+Docker+%26+Self-Hosted+Homelabs" alt="Typing SVG" />
+</p>
+
+<!-- SOCIAL LINKS & PROFILE VIEWS -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryojatypamungkas/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:aryopamungkas2004@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=aryojpamungkas&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <!-- SOCIAL LINKS & PROFILE VIEWS -->
